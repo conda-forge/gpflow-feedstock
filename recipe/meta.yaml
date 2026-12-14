@@ -27,7 +27,7 @@ requirements:
     - multipledispatch >=0.6
     - numpy <2
     - packaging
-    - python >={{ python_min }}
+    - python >={{ python_min }}, <3.13
     - scipy
     - setuptools >=41.0.0
     - tabulate
