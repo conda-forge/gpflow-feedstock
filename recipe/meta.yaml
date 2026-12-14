@@ -25,7 +25,7 @@ requirements:
     - deprecated
     - lark >=1.1.0
     - multipledispatch >=0.6
-    - numpy
+    - numpy <2
     - packaging
     - python >={{ python_min }}
     - scipy
