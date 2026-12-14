@@ -31,7 +31,7 @@ requirements:
     - scipy
     - setuptools >=41.0.0
     - tabulate
-    - tensorflow >=2.4.0
+    - tensorflow >=2.4.0, <2.18
     - tensorflow-probability >=0.12.0
     - typing-extensions
     - tf-keras
